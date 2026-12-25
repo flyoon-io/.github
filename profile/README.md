@@ -4,7 +4,7 @@
 
 # Flyoon · 飞云
 
-**Independent VPS plan comparison, live stock tracking, provider ownership history, and DKIM-verified buyer reviews.** *(Not affiliated with Fly.io.)*
+**Independent VPS plan comparison, live stock tracking, provider ownership history, and DKIM-verified buyer reviews.**
 
 独立、透明的 VPS 选型对比与商家信用核验平台，覆盖 57+ 家主流与特色 VPS 商家、2,800+ 款套餐、48 个机房地区及 CN2 GIA / 联通 9929 / 移动 CMIN2 / 日本软银 / 日本 IIJ 优化线路。
 
