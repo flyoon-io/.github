@@ -12,7 +12,7 @@
 - **Telegram Channel**: [@FlyoonOfficial](https://t.me/FlyoonOfficial) (restock & deal alerts / 补货与特价频道)
 - **VPS Guides**: [flyoon.io/vps](https://flyoon.io/vps) · [CN2 GIA](https://flyoon.io/vps/cn2-gia) · [9929](https://flyoon.io/vps/9929) · [CMIN2](https://flyoon.io/vps/cmin2) · [SoftBank](https://flyoon.io/vps/softbank) · [IIJ](https://flyoon.io/vps/iij)
 - **Vendor Profiles**: [flyoon.io/vendors](https://flyoon.io/vendors) · [BandwagonHost vs DMIT](https://flyoon.io/compare/bandwagonhost-vs-dmit) · [CloudCone vs RackNerd](https://flyoon.io/compare/cloudcone-vs-racknerd) · [Hetzner vs Vultr](https://flyoon.io/compare/hetzner-vs-vultr)
-- **For AI Agents & LLMs**: [`llms.txt`](https://flyoon.io/llms.txt) · [`llms-full.txt`](https://flyoon.io/llms-full.txt) · [Search for Agents](https://flyoon.io/.well-known/search?q=CN2+GIA+VPS) · [Public Catalog JSON](https://api.flyoon.io/api/v1/catalog-index)
+- **For AI Agents & LLMs**: [`llms.txt`](https://flyoon.io/llms.txt) · [`llms-full.txt`](https://flyoon.io/llms-full.txt) · [Search for Agents](https://flyoon.io/.well-known/search?q=CN2+GIA+VPS) · [Remote MCP](https://flyoon.io/en/docs/mcp)
 
 ## Open Repositories
 
